@@ -13,10 +13,10 @@ import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 
 const SLIDES = [
   { src: "/image-1.jpg", alt: "आदिवासी हलबा/हलबी समाज कल्याण समिति" },
-  { src: "/image-2.png", alt: "सामाजिक कार्यक्रम एवं उत्सव" },
-  { src: "/image-3.png", alt: "श्री विट्ठल-रुक्मिणी मंदिर एवं धर्मशाला धाम, उज्जैन" },
-  { src: "/image-4.jpg", alt: "समाज बंधुता एवं सामुदायिक आयोजन" },
-  { src: "/image-5.jpg", alt: "सांस्कृतिक विरासत एवं परंपरा" },
+  { src: "/image-2.jpg", alt: "सामाजिक कार्यक्रम एवं उत्सव" },
+  { src: "/image-3.jpg", alt: "श्री विट्ठल-रुक्मिणी मंदिर एवं धर्मशाला धाम, उज्जैन" },
+  { src: "/image-4.png", alt: "समाज बंधुता एवं सामुदायिक आयोजन" },
+  { src: "/image-5.png", alt: "सांस्कृतिक विरासत एवं परंपरा" },
 ];
 
 const AUTOPLAY_INTERVAL = 4500;
